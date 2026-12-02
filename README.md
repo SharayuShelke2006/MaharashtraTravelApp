@@ -431,19 +431,6 @@ If you have ideas for improving travel discovery or making the platform more use
 
 ---
 
-## 👩‍💻 Author
-
-**Sharayu Shelke**
-
-B.Tech – Artificial Intelligence and Data Science
-
-Interested in Flutter Development, Full Stack Development, and AI-powered applications.
-
-- GitHub: [Your GitHub Profile](https://github.com/YOUR_USERNAME)
-- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/YOUR_PROFILE/)
-
----
-
 ## 💚 A Little Thought Behind the Project
 
 > Every destination has a story, and sometimes the most beautiful stories are found beyond the popular tourist spots.
@@ -451,3 +438,16 @@ Interested in Flutter Development, Full Stack Development, and AI-powered applic
 Built with Flutter, curiosity, and a love for travelling.
 
 **Happy Exploring! 🌍**
+
+<img width="500" height="500" alt="1" src="https://github.com/user-attachments/assets/925dabee-ca7c-4f9d-83cf-0cd3f5ff3b60" />
+<img width="500" height="500" alt="2" src="https://github.com/user-attachments/assets/81dbe730-c383-4bc5-af4b-a8e9e1caa37b" />
+<img width="500" height="500" alt="3" src="https://github.com/user-attachments/assets/708ced07-68f1-4349-bb25-ceef82a0dd67" />
+<img width="500" height="500" alt="4" src="https://github.com/user-attachments/assets/b35b897c-339f-4ce0-aede-07c5f61d3b24" />
+<img width="500" height="500" alt="5" src="https://github.com/user-attachments/assets/92f6c38b-d061-4efe-93b1-f1d4c97712dd" />
+<img width="500" height="500" alt="6" src="https://github.com/user-attachments/assets/05cb1559-d041-4e9a-a430-224b8ef33ebb" />
+
+
+
+
+
+
